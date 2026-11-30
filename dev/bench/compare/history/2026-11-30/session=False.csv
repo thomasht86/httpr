@@ -1,0 +1,8 @@
+name,session,cpu_time 200k,cpu_time 50k,cpu_time 5k,cpu_time json/10?gzip=false,cpu_time json/10?gzip=true,cpu_time json/1?gzip=false,cpu_time json/1?gzip=true,time 200k,time 50k,time 5k,time json/10?gzip=false,time json/10?gzip=true,time json/1?gzip=false,time json/1?gzip=true
+curl_cffi 0.17.0,False,0.56,0.24,0.1,,,,,0.7,0.37,0.21,,,,
+httpr 0.7.8,False,0.45,0.14,0.04,,,,,0.58,0.25,0.15,,,,
+httpx 0.29.0,False,2.23,1.79,1.77,,,,,2.37,1.92,1.88,,,,
+httpx2 2.17.0,False,0.71,0.39,0.37,,,,,0.82,0.48,0.48,,,,
+pycurl 7.49.0,False,0.58,0.16,0.06,,,,,0.73,0.28,0.18,,,,
+requests 2.34.2,False,0.76,0.41,0.29,,,,,0.9,0.53,0.43,,,,
+tls_client 2.0.0,False,2.23,0.77,0.33,,,,,1.74,0.68,0.38,,,,
